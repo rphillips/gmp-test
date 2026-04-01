@@ -1,0 +1,8 @@
+[Unit]
+Description=Go Max Procs Test
+
+[Service]
+Type=oneshot
+CPUAffinity=0 1
+ExecStart=%h/.local/bin/gmp-test
+StandardOutput=journal
